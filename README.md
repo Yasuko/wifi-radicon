@@ -29,7 +29,7 @@
 
 - DRS 機能（ヘッドキャップ）
   
-  ![DRS](files/うさみみDRS_GIF.gif)
+  ![DRS](_drs_head_cap/files/うさみみDRS_GIF.gif)
 
 - タイム計測ゲート
   
